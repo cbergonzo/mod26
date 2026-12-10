@@ -1,0 +1,145 @@
+Name,Short Name,Modification type,Comment,Mod08 Name,Mod08 Alternate,Backbone,Sugar,Base,3 Letter Code,Residue name
+1-methyladenosine,m1A,base,,1MA,,RPO,RC3,M1A,1MA,1MA
+2-methylthio-N6-hydroxynorvalyl carbamoyladenosine,ms2hn6A,base,,26A,,RPO,RC3,SHA,26A,26A
+2-methyladenosine,m2A,base,,2MA,,RPO,RC3,M2A,2MA,2MA
+2'-O-ribosylphosphate adenosine,,,,2RA,,RPO,2RP,RAA,2RA,
+N6-methyl-N6-threonylcarbamoyladenosine,m6t6A,base,,66A,,RPO,RC3,T6A,66A,66A
+N6-acetyladenosine,ac6A,base,,6AA,,RPO,RC3,A6A,6AA,6AA
+N6-glycinylcarbamoyladenosine,g6A,base,base only,6GA,,RPO,RC3,G6A,6GA,6GA
+N6-isopentenyladenosine,i6A,base,,6IA,,RPO,RC3,I6A,6IA,6IA
+N6-methyladenosine,m6A,base,,6MA,M2A,RPO,RC3,N6A,6MA,6MA
+N6-threonylcarbamoyladenosine,,,,6TA,,RPO,RC3,T6A,6TA,6TA
+"N6,N6-dimethyladenosine","m6,6A",base,,DMA,,RPO,RC3,M6A,DMA,
+N6-(cis-hydroxyisopentenyl)adenosine,io6A,base,,HIA,,RPO,RC3,IOA,HIA,HIA
+N6-hydroxynorvalylcarbamoyladenosine,hn6A,base,,HNA,,RPO,RC3,H6A,HNA,HNA
+"1,2'-O-dimethyladenosine",m1Am,base+sugar,,M2A,,RPO,OME,M1A,M2A,M2A
+"N6,2'-O-dimethyladenosine",m6Am,base+sugar,,MMA,,RPO,OME,N6A,MMA,MMA
+2'-O-methyladenosine,,,,MRA,A2M,RPO,OME,RAA,MRA,MRA
+"N6,N6,2'-O-trimethyladenosine","m6,6Am",base+sugar,,MTA,,RPO,OME,M6A,MTA,
+2-methylthio-N6-(cis-hydroxyisopentenyl) adenosine,ms2io6A,base,,SIA,,RPO,RC3,S6A,SIA,SIA
+2-methylthio-N6-methyladenosine,ms2m6A,base,,SMA,,RPO,RC3,MSA,SMA,SMA
+2-methylthio-N6-isopentenyladenosine,ms2i6A,base,,SPA,,RPO,RC3,SIA,SPA,SPA
+2-methylthio-N6-threonylcarbamoyladenosine,ms2t6A,base,,STA,,RPO,RC3,STA,STA,STA
+2- methylthiomethylenethio-N6-isopentenyl-adenosine,msms2i6A,base,,,,RPO,RC3,TMA,MPI,MPI
+"2,8-dimethyladenosine","m2,8A",base,,,,RPO,RC3,DMA,28A,28A
+2-methylthio cyclic N6-threonylcarbamoyladenosine,ms2ct6A,base,,,,RPO,RC3,MTA,MCA,MCA
+2-methylthio-N6-isopentenyl-adenosine-5'-monophosphate,pms2i6A,base,,,,RPO,RC3,MIA,IMA,IMA
+8-methyladenosine,m8A,base,,,,RPO,RC3,M8A,8MA,8MA
+adenosine,A,base,,,,RPO,RC3,AAA,RPA,
+cyclic N6-threonylcarbamoyladenosine,ct6A,base,,,,RPO,RC3,CTA,CTC,CTC
+hydroxy-N6-threonylcarbamoyladenosine,ht6A,base,,,,RPO,RC3,HTA,T6A,T6A
+N6-formyladenosine,f6A,base,,,,RPO,RC3,F6A,FOA,FOA
+N6-hydroxymethyladenosine,hm6A,base,base only,,,RPO,RC3,HMA,N6H,N6H
+N6-threonylcarbamoyladenosine-5'-monophosphate,pt6A,base,,,,RPO,RC3,TCA,T6P,T6P
+2-thiocytidine,s2C,base,,2SC,,RPO,RC3,S2C,2SC,2SC
+3-methylcytidine,m3C,base,,3MC,,RPO,RC3,M3C,3MC,3MC
+N4-acetylcytidine,ac4C,base,,4AC,,RPO,RC3,A4C,4AC,4AC
+N4-methylcytidine,m4C,base,,4MC,,RPO,RC3,N4C,4MC,4MC
+5-formylcytidine,f5C,base,,5FC,,RPO,RC3,F5C,5FC,5FC
+5-methylcytidine,m5C,base,,5MC,,RPO,RC3,M5C,5MC,5MC
+5-hydroxymethylcytidine,hm5C,base,,HMC,,RPO,RC3,H5C,HMC,HMC
+2-lysidine,k2C,base,,K2C,,RPO,RC3,K2C,K2C,
+N4-acetyl-2'-O-methylcytidine,ac4Cm,base+sugar,,MAC,,RPO,OME,A4C,MAC,MAC
+5-formyl-2'-O-methylcytidine,f5Cm,base,,MFC,,RPO,OME,F5C,MFC,MFC
+"5,2'-O-dimethylcytidine",m5Cm,base+sugar,base only,MMC,,RPO,OME,M5C,MMC,MMC
+2'-O-methylcitidine,,,,MRC,OMC,RPO,OME,RCC,MRC,MRC
+"N4,2'-O-dimethylcytidine",m4Cm,base+sugar,,M4C,,RPO,OME,N4C,M4C,M4C
+"N4,N4,2'-O-trimethylcytidine","m4,4Cm",base+sugar,,MTC,,RPO,OME,M4C,MTC,
+2'-O-methyl-5-hydroxymethylcytidine,hm5Cm,base+sugar,,,,RPO,OME,H5C,5HC,5HC
+5-hydroxycytidine,ho5C,base,,,,RPO,RC3,O5C,HCM,HCM
+agmatidine,C+,base,,,,RPO,RC3,BPC,AGM,AGM
+cytidine,C,base,,,,RPO,RC3,CCC,RPC,
+"N4,N4-dimethylcytidine","m4,4C",base,,,,RPO,RC3,M4C,M2C,
+1-methylguanosine,m1G,base,,1MG,,RPO,RC3,M1G,1MG,1MG
+"N2,7-dimethylguanosine","m2,7G",base,,27G,,RPO,RC3,7MG,27G,27G
+N2-methylguanosine,m2G,base,,2MG,G7M,RPO,RC3,M2G,2MG,2MG
+2'-O-ribosylphosphate guanosine,,,,2RG,,RPO,2RP,RGG,2RG,
+7-methylguanosine,m7G,base,base only,7MG,UBG,RPO,RC3,M7G,7MG,7MG
+undermodified hydroxywybutosine,OHyWx,base,,BUG,,RPO,RC3,OHW,BUG,BUG
+7-aminomethyl-7-deazaguanosine,preQ1,base,,DAG,,RPO,RC3,NMG,DAG,DAG
+7-cyano-7-carbaguanine,preQ0base,base ,,DCG,M2G,RPO,RC3,C7G,DCG,DCG
+"N2,N2-dimethylguanosine","m2,2G",base,,DMG,,RPO,RC3,2MG,DMG,
+4-demethylwyosine,imG-14,base,,DWG,,RPO,RC3,I4G,DWG,DWG
+epoxyqueuosine,oQ,base, +1 charge @N7,EQG,,RPO,RC3,EOQ,EQG,EQG
+hydroxywybutosine,OHyW,base,,HWG,,RPO,RC3,HWB,HWG,HWG
+isowyosine,imG2,base,,IWG,,RPO,RC3,IG2,IWG,IWG
+"N2,7,2'-O-trimethylguanosine","m2,7Gm",base+sugar,,M7G,,RPO,OME,7MG,M7G,M7G
+"N2,2'-O-dimethylguanosine",m2Gm,base+sugar,,MMG,,RPO,OME,M2G,MMG,MMG
+"1,2'-O-dimethylguanosine",m1Gm,base+sugar,,M1G,,RPO,OME,M1G,M1G,
+2'-O-methylguanosine,,,,MRG,OMG,RPO,OME,RGG,MRG,MRG
+"N2,N2,2'-O-trimethylguanosine","m2,2Gm",base+sugar,,MTG,,RPO,OME,2MG,MTG,
+"N2,N2,7-trimethylguanosine","m2,2,7G",base,,N2G,,RPO,RC3,TMG,N2G,
+peroxywybutosine,o2yW,base,,PBG,,RPO,RC3,IPG,PBG,PBG
+galactosyl-queuosine,galQ,base,,QGG,,RPO,RC3,GAQ,QGG,QGG
+mannosyl-queuosine,manQ,base,,QMG,QUO,RPO,RC3,MQG,QMG,QMG
+queuosine,Q,base,,QUG,,RPO,RC3,QUE,QUG,QUG
+archaeosine,G+,base,,RCG,YG,RPO,RC3,ACG,RCG,RCG
+wybutosine,yW,base,,WBG,,RPO,RC3,WYB,WBG,WBG
+methylwyosine,mimG,base,only the base,WMG,,RPO,RC3,MWG,WMG,WMG
+wyosine,imG,base,,WYG,,RPO,RC3,IMG,WYG,WYG
+7-aminocarboxypropyl-demethylwyosine,yW-86,base,,,,RPO,RC3,YW8,MCM,MCM
+7-aminocarboxypropylwyosine,yW-72,base,,,,RPO,RC3,YW7,YWS,YWS
+7-aminocarboxypropylwyosine methyl ester,yW-58,base,,,,RPO,RC3,YW5,YWM,YWM
+7-aminomethyl-7-carbaguanine,preQ1base,base,,,,RPO,RC3,PQG,NMG,NMG
+glutamyl-queuosine,gluQ,base,,,,RPO,RC3,GLQ,GQQ,GQQ
+guanosine,G,base,,,,RPO,RC3,GGG,RPG,
+methylated undermodified hydroxywybutosine,OHyWy,base,,,,RPO,RC3,OMW,MHW,MHW
+queuine,Qbase,base,,,,RPO,RC3,BQG,QUE,QUE
+wybutosine[C15(S)]-5'-monophosphate,pyyW,base,,,,RPO,RC3,PYW,YBS,YBS
+2-thiouridine,s2U,base,,2SU,,RPO,RC3,SSU,2SU,2SU
+3-(3-amino-3-carboxypropyl)uridine,acp3U,base,,3AU,,RPO,RC3,N3U,3AU,3AU
+3-methyluridine,m3U,base,,3MU,S4U,RPO,RC3,M3U,3MU,3MU
+4-thiouridine,s4U,base,,4SU,,RPO,RC3,S4U,4SU,4SU
+5-methyl-2-thiouridine,m5s2U,base,1-methylguanosine with modified sugar,52U,,RPO,RC3,5SU,52U,52U
+5-methylaminomethyluridine,mnm5U,base,5-carbamoylhydroxymethyluridine with modified sugar,5AU,,RPO,RC3,MNU,5AU,5AU
+5-carboxymethyluridine,cm5U,base,inosine with modified sugar,5CU,,RPO,RC3,C5U,5CU,5CU
+5-carboxymethylaminomethyluridine,cmnm5U,base,"N6,N6-methyladenosine with modified sugar",5DU,,RPO,RC3,COU,5DU,5DU
+5-hydroxyuridine,ho5U,base,N4-methylcytidine with modified sugar,5HU,,RPO,RC3,H5U,5HU,5HU
+5-methyluridine,m5U,base,5-methoxycarbonylmethyluridine with modified sugar,5MU,,RPO,RC3,M5U,5MU,5MU
+5-taurinomethyluridine,tm5U,base,5-methyluridine with modified sugar,5TU,,RPO,RC3,T5U,5TU,5TU
+5-carbamoylmethyluridine,ncm5U,base,modified glycosidic bond + base,BCU,H2U,RPO,RC3,CMU,BCU,BCU
+5-(carboxyhydroxymethyl)uridine methyl ester,mchm5U,base,,CMU,,RPO,RC3,HMU,CMU,CMU
+dihydrouridine,D,base,5-(isopentenylaminomethyl)uridine with modified sugar,DHU,,RPO,RC3,BDD,DHU,DHU
+5-methyldihydrouridine,m5D,base,3-methyluridine with modified sugar,DMU,,RPO,RC3,M5D,DMU,DMU
+5-methylaminomethyl-2-thiouridine,mnm5s2U,base,5-carboxymethylaminomethyluridine with modified sugar,ESU,,RPO,RC3,MSU,ESU,ESU
+5-carboxyhydroxymethyluridine,chm5U,base,modified glycosidic bond + base,HCU,,RPO,RC3,CHU,HCU,HCU
+5-(isopentenylaminomethyl)uridine,,,,IAU,,RPO,RC3,INU,IAU,IAU
+5-(isopentenylaminomethyl)-2-thiouridine,,,,ISU,,RPO,RC3,ISU,ISU,
+"3,2'-O-dimethyluridine",m3Um,base+sugar,,M3U,,RPO,OME,M3U,M3U,
+5-carboxymethylaminomethyl-2'-O-methyluridine,cmnm5Um,base+sugar,1-methyladenosine with modified sugar,MAU,,RPO,OME,COU,MAU,MAU
+5-carbamoylmethyl-2'-O-methyluridine,ncm5Um,base+sugar,modified glycosidic bond + base,MCU,,RPO,OME,CMU,MCU,MCU
+5-methoxycarbonylmethyl-2'-O-methyluridine,mcm5Um,base+sugar,"N4,N4-methylcytidine with modified sugar",MEU,,RPO,OME,MCU,MEU,MEU
+5-(isopentenylaminomethyl)-2'-O-methyluridine,,,,MIU,,RPO,OME,INU,MIU,MIU
+"5,2'-O-dimethyluridine",m5Um,base+sugar,,MMU,,RPO,OME,M5U,MMU,MMU
+2'-O-methylpseudouridine,,,,MRU,,RPO,OME,PUU,MRU,MRU
+2-thio-2'-O-methyluridine,s2Um,base+sugar,,MSU,,RPO,OME,SSU,MSU,MSU
+uridine 5-oxyacetic acid,cmo5U,base,,OAU,,RPO,RC3,O5U,OAU,OAU
+5-methoxycarbonylmethyluridine,mcm5U,base,5-hydroxymethylcytidine with modified sugar,OCU,,RPO,RC3,MCU,OCU,OCU
+uridine 5-oxyacetic acid methyl ester,mcmo5U,base,,OEU,,RPO,RC3,OMU,OEU,OEU
+5-methoxyuridine,mo5U,base,"N2,N2-dimethylguanosine with modified sugar",OMU,,RPO,RC3,MOU,OMU,OMU
+5-aminomethyl-2-thiouridine,nm5s2U,base,,SAU,,RPO,RC3,NSU,SAU,SAU
+5-carboxymethylaminomethyl-2-thiouridine,cmnm5s2U,base,N6-methyladenosine with modified sugar,SCU,,RPO,RC3,CNU,SCU,SCU
+5-methoxycarbonylmethyl-2-thiouridine,mcm5s2U,base,N4-acetylcytidine with modified sugar,SMU,,RPO,RC3,MMU,SMU,SMU
+5-taurinomethyl-2-thiouridine,tm5s2U,base,2-thiouridine with modified sugar,STU,,RPO,RC3,TSU,STU,STU
+2-geranylthiouridine,ges2U,base,,,,RPO,RC3,GSU,G2U,G2U
+2'-O-methyluridine 5-oxyacetic acid methyl ester,mcmo5Um,base+sugar,,,,RPO,OME,OMU,CMO,CMO
+"3-(3-amino-3-carboxypropyl)-5,6-dihydrouridine",acp3D,base,,,,RPO,RC3,NCD,DHP,DHP
+3-(3-amino-3-carboxypropyl)pseudouridine,acp3Y,sugar/base,,,,RPO,RC3,C3Y,ACP,ACP
+5-(carboxyhydroxymethyl)-2'-O-methyluridine methyl ester,mchm5Um,base+sugar,,,,RPO,OME,5CS,MCH,
+5-aminomethyl-2-geranylthiouridine,,,,,,RPO,RC3,NGU,AMG,AMG
+5-aminomethyluridine,inm5s2U,base,,,,RPO,RC3,N5U,AMU,AMU
+5-carbamoylhydroxymethyluridine,inm5U,base,,,,RPO,RC3,HOU,CAU,CAU
+5-carbamoylmethyl-2-thiouridine,nm5ges2U,base,,,,RPO,RC3,NMU,CM2,CM2
+5-carboxymethyl-2-thiouridine,nm5se2U,base,,,,RPO,RC3,CSU,U2S,U2S
+5-carboxymethylaminomethyl-2-geranylthiouridine,nm5U,base,,,,RPO,RC3,CGU,CMG,CMG
+5-cyanomethyluridine,nchm5U,base,modified glycosidic bond + base,,,RPO,RC3,5CU,CNU,CNU
+5-methylaminomethyl-2-geranylthiouridine,ncm5s2U,base,modified glycosidic bond + base,,,RPO,RC3,MGU,PSI,PSI
+pseudouridine,Y,sugar/base,5-carboxyhydroxymethyluridine with modified sugar,PSU,,RPO,RC3,PUU,PSU,PSU
+1-methyl-3-(3-amino-3-carboxypropyl)pseudouridine,m1acp3Y,sugar/base,,13P,,RPO,RC3,MCY,13P,13P
+1-methylpseudouridine,m1Y,sugar/base,,1MP,SUR,RPO,RC3,M1Y,1MP,1MP
+3-methylpseudouridine,m3Y,sugar/base,,3MP,CMU,RPO,RC3,M3Y,3MP,3MP
+2'-O-methylpseudouridine,U,base,uridine 5-oxyacetic acid methyl ester with modified sugar,MRP,,RPO,OME,PUU,MRP,MRP
+inosine,,,,INO,,RPO,RC3,BII,INO,INO
+1-methylinosine,,,,1MI,,RPO,RC3,M1I,1MI,1MI
+"1,2'-O-dimethylinosine",,,,MMI,,RPO,OME,M1I,MMI,MMI
+2'-O-methylinosine,,,,MRI,,RPO,OME,BII,MRI,MRI

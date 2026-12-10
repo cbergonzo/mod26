@@ -1,0 +1,1655 @@
+-------------------------------------------------
+-----               modXNA                  -----
+----- Modified nucleotide residue Generator -----
+-------------------------------------------------
+modXNA.sh Version 1.9.3
+CPPTRAJ version 7.12.5 detected.
+  INPUT FILE: in.modxna
+  DAT DIR   : /home/bergonzoc/GIT/modxna.2026_12_08
+  Reading input from file: in.modxna
+  ===========================================================
+  New residue number : 1
+  New residue name is: 2RA
+  + [32mBackbone:[39m RPO
+  + [32mSugar:[39m 2RP
+  + [32mBase:[39m RAA
+  ===========================================================
+  + Checking masks from fragments... 
+  + [32mBackbone head atom to link:[39m RPO @P
+  + [32mBackbone head atoms to strip:[39m RPO @O3',C3,H31,H32,H33
+  + [32mBackbone tail atom to link:[39m RPO @O5'
+  + [32mBackbone tail atoms to strip:[39m RPO @C5',H5'1,H5'2,H5'3
+
+  + [32mBase head atom to link:[39m RAA @N9
+  + [32mBase head atoms to strip:[39m RAA @C1',H1',O4',HHO4,C2',H2'1,H2'3,H2'2
+
+  + [32mSugar head atom to link:[39m 2RP @C5'
+  + [32mSugar head atoms to strip:[39m 2RP @O5',HO5'
+  + [32mSugar tail atom to link:[39m 2RP @O3'
+  + [32mSugar tail atoms to strip:[39m 2RP @HO3'
+  + [32mSugar anchor atom to link:[39m 2RP @C1'
+  + [32mSugar anchor atoms to strip:[39m 2RP @H101,H102,H103,C10
+Replacing sugar O3' -0.726915 with backbone OP3 -0.5232
+Replacing sugar C1' 0.372875 with base C1' 0.039400
+Replacing sugar H1' -0.000851 with base H1' 0.200700
+Has mods: 1  Base has mods: 0  Sugar has mods: 1
+Applying JCC to sugar
+
+CPPTRAJ: Trajectory Analysis. V7.12.5 (GitHub)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/09/26 14:56:38
+| Available memory: 3.962 GB
+
+INPUT: Reading input from 'tmp.cpptraj.sugarmod.in'
+  [parm tmp.sugar.mol2]
+	Reading 'tmp.sugar.mol2' as Mol2 File
+    Reading Mol2 file tmp.sugar.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: 2RP
+	Head        : @C5'
+	HeadStrip   : @O5',HO5'
+	Tail        : @O3'
+	TailStrip   : @HO3'
+	Anchor      : @C1'
+	AnchorStrip : @H101,H102,H103,C10
+	Determining bond length parameters from element types for 'tmp.sugar.mol2'.
+    Mol2 contains 42 atoms, 1 residues,
+  [loadcrd tmp.sugar.mol2 name sugarfragment]
+	Reading 'tmp.sugar.mol2' as Mol2
+	Loading trajectory 'tmp.sugar.mol2' as 'sugarfragment'
+----- tmp.sugar.mol2 (1-1, 1) -----
+  [change crdset sugarfragment charge by -0.1750 of @C3']
+	Using topology from COORDS set 'sugarfragment'
+	Mask [@C3'] corresponds to 1 atoms.
+	Changing charge of atom ':1@C3'' by -0.175 to -0.028299
+  [change crdset sugarfragment charge by 0.1750 of @H3']
+	Using topology from COORDS set 'sugarfragment'
+	Mask [@H3'] corresponds to 1 atoms.
+	Changing charge of atom ':1@H3'' by 0.175 to 0.159118
+  [change crdset sugarfragment charge by -0.2000 of @C5']
+	Using topology from COORDS set 'sugarfragment'
+	Mask [@C5'] corresponds to 1 atoms.
+	Changing charge of atom ':1@C5'' by -0.2 to 0.037571
+  [change crdset sugarfragment charge by 0.100 of @H5']
+	Using topology from COORDS set 'sugarfragment'
+Warning: Mask '@H5'' selects no atoms.
+  [change crdset sugarfragment charge by 0.100 of @H5'']
+	Using topology from COORDS set 'sugarfragment'
+Warning: Mask '@H5''' selects no atoms.
+  [crdout sugarfragment tmp2.sugar.mol2]
+	Using set 'sugarfragment'
+----- sugarfragment (1-1, 1) -----
+	Writing 'tmp2.sugar.mol2' as Mol2
+	ModXNA data present and no title set; writing ModXNA metadata in title.
+  'tmp2.sugar.mol2' is a Tripos Mol2 file, Parm tmp.sugar.mol2: Writing 1 frames (1-Last, 1)
+100% Complete.
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+Warning: No input trajectories specified.
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (1 total):
+	sugarfragment "sugarfragment" (coordinates), size is 1 (0.580 kB)
+    Total data set memory usage is at least 0.580 kB
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.00%)
+TIME:		Trajectory Process : 0.0000 s (  0.00%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s ( 52.63%)
+TIME:		Other              : 0.0000 s (  0.47%)
+TIME:	Run Total 0.0000 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 0.0086 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+
+CPPTRAJ: Trajectory Analysis. V7.12.5 (GitHub)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/09/26 14:56:38
+| Available memory: 4.309 GB
+
+INPUT: Reading input from 'tmp.strip.cpptraj'
+  [parm tmp.bb.mol2 name backbone]
+	Reading 'tmp.bb.mol2' as Mol2 File
+    Reading Mol2 file tmp.bb.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: RPO
+	Head        : @P
+	HeadStrip   : @O3',C3,H31,H32,H33
+	Tail        : @O5'
+	TailStrip   : @C5',H5'1,H5'2,H5'3
+	Determining bond length parameters from element types for 'tmp.bb.mol2'.
+    Mol2 contains 13 atoms, 1 residues,
+  [trajin tmp.bb.mol2 parm backbone]
+	Reading 'tmp.bb.mol2' as Mol2
+  [strip @O3',C3,H31,H32,H33]
+    STRIP: Stripping atoms in mask [@O3',C3,H31,H32,H33]
+  [strip @C5',H5'1,H5'2,H5'3 charge -0.8832]
+    STRIP: Stripping atoms in mask [@C5',H5'1,H5'2,H5'3]
+	Total charge of remaining atoms will be scaled to -0.8832
+  [trajout tmp.backbone-striped.mol2 mol2]
+	Writing 'tmp.backbone-striped.mol2' as Mol2
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: backbone tmp.bb.mol2, 13 atoms, 1 res, box: None, 1 mol
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'tmp.bb.mol2' is a Tripos Mol2 file, Parm tmp.bb.mol2 (reading 1 of 1)
+  Coordinate processing will occur on 1 frames.
+
+OUTPUT TRAJECTORIES (1 total):
+  'tmp.backbone-striped.mol2' (1 frames) is a Tripos Mol2 file
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'tmp.bb.mol2' (2 actions):
+  0: [strip @O3',C3,H31,H32,H33]
+	Stripping 5 atoms.
+	Stripped topology: 8 atoms, 1 res, box: None, 1 mol
+  1: [strip @C5',H5'1,H5'2,H5'3 charge -0.8832]
+	Stripping 4 atoms.
+	Stripped topology: 4 atoms, 1 res, box: None, 1 mol
+	ModXNA data present and no title set; writing ModXNA metadata in title.
+.....................................................
+ACTIVE OUTPUT TRAJECTORIES (1):
+  tmp.backbone-striped.mol2 (coordinates)
+----- tmp.bb.mol2 (1-1, 1) -----
+100% Complete.
+
+Read 1 frames and processed 1 frames.
+TIME: Avg. throughput= 953.2888 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.82%)
+TIME:		Trajectory Process : 0.0010 s ( 50.90%)
+TIME:		Action Post        : 0.0000 s (  0.05%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s (  0.10%)
+TIME:		Other              : 0.0010 s (  0.48%)
+TIME:	Run Total 0.0021 s
+---------- RUN END ---------------------------------------------------
+  [clear all]
+	Clearing Actions.
+	Clearing input trajectories/ensembles.
+	Clearing reference coordinates.
+	Clearing output trajectories.
+	Clearing topologies.
+	Clearing Analyses.
+	Clearing data files.
+	Clearing data sets.
+  [parm tmp2.sugar.mol2 name sugar]
+	Reading 'tmp2.sugar.mol2' as Mol2 File
+    Reading Mol2 file tmp2.sugar.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: 2RP
+	Head        : @C5'
+	HeadStrip   : @O5',HO5'
+	Tail        : @O3'
+	TailStrip   : @HO3'
+	Anchor      : @C1'
+	AnchorStrip : @H101,H102,H103,C10
+	Determining bond length parameters from element types for 'tmp2.sugar.mol2'.
+    Mol2 contains 42 atoms, 1 residues,
+  [trajin tmp2.sugar.mol2 parm sugar]
+	Reading 'tmp2.sugar.mol2' as Mol2
+  [strip @HO3']
+    STRIP: Stripping atoms in mask [@HO3']
+  [strip @H101,H102,H103,C10]
+    STRIP: Stripping atoms in mask [@H101,H102,H103,C10]
+  [strip @O5',HO5' charge -0.01191]
+    STRIP: Stripping atoms in mask [@O5',HO5']
+	Total charge of remaining atoms will be scaled to -0.01191
+  [trajout tmp.sugar-striped.mol2 mol2]
+	Writing 'tmp.sugar-striped.mol2' as Mol2
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: sugar tmp2.sugar.mol2, 42 atoms, 1 res, box: None, 1 mol
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'tmp2.sugar.mol2' is a Tripos Mol2 file, Parm tmp2.sugar.mol2 (reading 1 of 1)
+  Coordinate processing will occur on 1 frames.
+
+OUTPUT TRAJECTORIES (1 total):
+  'tmp.sugar-striped.mol2' (1 frames) is a Tripos Mol2 file
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'tmp2.sugar.mol2' (3 actions):
+  0: [strip @HO3']
+	Stripping 1 atoms.
+	Stripped topology: 41 atoms, 1 res, box: None, 1 mol
+  1: [strip @H101,H102,H103,C10]
+	Stripping 4 atoms.
+	Stripped topology: 37 atoms, 1 res, box: None, 1 mol
+  2: [strip @O5',HO5' charge -0.01191]
+	Stripping 2 atoms.
+	Stripped topology: 35 atoms, 1 res, box: None, 1 mol
+	ModXNA data present and no title set; writing ModXNA metadata in title.
+.....................................................
+ACTIVE OUTPUT TRAJECTORIES (1):
+  tmp.sugar-striped.mol2 (coordinates)
+----- tmp2.sugar.mol2 (1-1, 1) -----
+100% Complete.
+
+Read 1 frames and processed 1 frames.
+TIME: Avg. throughput= 687.7579 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.66%)
+TIME:		Trajectory Process : 0.0015 s ( 73.55%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s (  0.05%)
+TIME:		Other              : 0.0005 s (  0.26%)
+TIME:	Run Total 0.0020 s
+---------- RUN END ---------------------------------------------------
+  [clear all]
+	Clearing Actions.
+	Clearing input trajectories/ensembles.
+	Clearing reference coordinates.
+	Clearing output trajectories.
+	Clearing topologies.
+	Clearing Analyses.
+	Clearing data files.
+	Clearing data sets.
+  [parm tmp2.base.mol2 name base]
+	Reading 'tmp2.base.mol2' as Mol2 File
+    Reading Mol2 file tmp2.base.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: RAA
+	Head        : @N9
+	HeadStrip   : @C1',H1',O4',HHO4,C2',H2'1,H2'3,H2'2
+	Determining bond length parameters from element types for 'tmp2.base.mol2'.
+    Mol2 contains 22 atoms, 1 residues,
+  [trajin tmp2.base.mol2 parm base]
+	Reading 'tmp2.base.mol2' as Mol2
+  [strip @C1',H1',O4',HHO4,C2',H2'1,H2'3,H2'2 charge -0.10489]
+    STRIP: Stripping atoms in mask [@C1',H1',O4',HHO4,C2',H2'1,H2'3,H2'2]
+	Total charge of remaining atoms will be scaled to -0.10489
+  [trajout tmp.base-striped.mol2 mol2]
+	Writing 'tmp.base-striped.mol2' as Mol2
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: base tmp2.base.mol2, 22 atoms, 1 res, box: None, 1 mol
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'tmp2.base.mol2' is a Tripos Mol2 file, Parm tmp2.base.mol2 (reading 1 of 1)
+  Coordinate processing will occur on 1 frames.
+
+OUTPUT TRAJECTORIES (1 total):
+  'tmp.base-striped.mol2' (1 frames) is a Tripos Mol2 file
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'tmp2.base.mol2' (1 actions):
+  0: [strip @C1',H1',O4',HHO4,C2',H2'1,H2'3,H2'2 charge -0.10489]
+	Stripping 8 atoms.
+	Stripped topology: 14 atoms, 1 res, box: None, 1 mol
+	ModXNA data present and no title set; writing ModXNA metadata in title.
+.....................................................
+ACTIVE OUTPUT TRAJECTORIES (1):
+  tmp.base-striped.mol2 (coordinates)
+----- tmp2.base.mol2 (1-1, 1) -----
+100% Complete.
+
+Read 1 frames and processed 1 frames.
+TIME: Avg. throughput= 784.9294 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.56%)
+TIME:		Trajectory Process : 0.0013 s ( 71.41%)
+TIME:		Action Post        : 0.0000 s (  0.06%)
+TIME:		Analysis           : 0.0000 s (  0.06%)
+TIME:		Data File Write    : 0.0000 s (  0.06%)
+TIME:		Other              : 0.0005 s (  0.28%)
+TIME:	Run Total 0.0018 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 0.0280 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+
+CPPTRAJ: Trajectory Analysis. V7.12.5 (GitHub)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/09/26 14:56:38
+| Available memory: 3.753 GB
+
+INPUT: Reading input from 'tmp.combine.cpptraj'
+  [parm tmp.sugar-striped.mol2]
+	Reading 'tmp.sugar-striped.mol2' as Mol2 File
+    Reading Mol2 file tmp.sugar-striped.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: 2RP
+	Head        : @C5'
+	HeadStrip   : @O5',HO5'
+	Tail        : @O3'
+	TailStrip   : @HO3'
+	Anchor      : @C1'
+	AnchorStrip : @H101,H102,H103,C10
+	Determining bond length parameters from element types for 'tmp.sugar-striped.mol2'.
+    Mol2 contains 35 atoms, 1 residues,
+  [loadcrd tmp.sugar-striped.mol2 name Sugar parm tmp.sugar-striped.mol2]
+	Reading 'tmp.sugar-striped.mol2' as Mol2
+	Loading trajectory 'tmp.sugar-striped.mol2' as 'Sugar'
+----- tmp.sugar-striped.mol2 (1-1, 1) -----
+  [parm tmp.backbone-striped.mol2]
+	Reading 'tmp.backbone-striped.mol2' as Mol2 File
+    Reading Mol2 file tmp.backbone-striped.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: RPO
+	Head        : @P
+	HeadStrip   : @O3',C3,H31,H32,H33
+	Tail        : @O5'
+	TailStrip   : @C5',H5'1,H5'2,H5'3
+	Determining bond length parameters from element types for 'tmp.backbone-striped.mol2'.
+    Mol2 contains 4 atoms, 1 residues,
+  [loadcrd tmp.backbone-striped.mol2 name Backbone parm tmp.backbone-striped.mol2]
+	Reading 'tmp.backbone-striped.mol2' as Mol2
+	Loading trajectory 'tmp.backbone-striped.mol2' as 'Backbone'
+----- tmp.backbone-striped.mol2 (1-1, 1) -----
+  [dataset connect Sugar headmask @C5']
+	Head atom mask: @C5'
+	1 sets.
+	Head atom# 18
+  [dataset connect Backbone tailmask @O5']
+	Tail atom mask: @O5'
+	1 sets.
+	Tail atom# 4
+  [sequence Backbone Sugar name BackboneSugar]
+	No template(s) specified with 'lib'; using any loaded templates.
+	2 residue templates found:
+	No parameter set(s) specified with 'parmset'; using any loaded sets.
+	Main sequence: Backbone Sugar
+	Output set name : BackboneSugar
+	Unit 'Backbone' has ModXNA info.
+Warning: No sequence mode specified and ModXNA info detected; using old sequence mode.
+	Unit 'Sugar' has ModXNA info.
+	Found 2 units.
+	Using the old 'sequence' routine compatible with modXNA.
+	Found 2 units.
+	Unit Backbone HEAD 0 TAIL 4
+	Unit Sugar HEAD 18 TAIL 4
+	Sequence topology: 4 atoms, 1 res, box: None, 1 mol
+	Connect Backbone atom 4 to Sugar atom 18
+  [change crdset BackboneSugar mergeres firstres 1 lastres 2]
+	Using topology from COORDS set 'BackboneSugar'
+	Originally 2 residues, merging 1-2, now 1 residues.
+  [change crdset BackboneSugar resname from * to 2RA]
+	Using topology from COORDS set 'BackboneSugar'
+	Changing residue RPO to 2RA
+  [change crdset BackboneSugar oresnums of :1 min 1 max 1]
+	Using topology from COORDS set 'BackboneSugar'
+	:1 selects 1 residues.
+	Original (output) res #s: 1 to 1 (1)
+	Changing original res# of residue 2RA:1 from 1 to 1
+  [crdout BackboneSugar tmp.BackboneSugar.mol2]
+	Using set 'BackboneSugar'
+----- BackboneSugar (1-1, 1) -----
+	Writing 'tmp.BackboneSugar.mol2' as Mol2
+  'tmp.BackboneSugar.mol2' is a Tripos Mol2 file, Parm BackboneSugar: Writing 1 frames (1-Last, 1)
+100% Complete.
+TIME: Total execution time: 0.0148 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+
+CPPTRAJ: Trajectory Analysis. V7.12.5 (GitHub)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/09/26 14:56:38
+| Available memory: 4.115 GB
+
+INPUT: Reading input from 'tmp.combine.cpptraj'
+  [parm tmp.BackboneSugar.mol2]
+	Reading 'tmp.BackboneSugar.mol2' as Mol2 File
+    Reading Mol2 file tmp.BackboneSugar.mol2 as topology file.
+	Determining bond length parameters from element types for 'tmp.BackboneSugar.mol2'.
+    Mol2 contains 39 atoms, 1 residues,
+  [loadcrd tmp.BackboneSugar.mol2 name BackboneSugar parm tmp.BackboneSugar.mol2]
+	Reading 'tmp.BackboneSugar.mol2' as Mol2
+	Loading trajectory 'tmp.BackboneSugar.mol2' as 'BackboneSugar'
+----- tmp.BackboneSugar.mol2 (1-1, 1) -----
+  [parm tmp.base-striped.mol2]
+	Reading 'tmp.base-striped.mol2' as Mol2 File
+    Reading Mol2 file tmp.base-striped.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: RAA
+	Head        : @N9
+	HeadStrip   : @C1',H1',O4',HHO4,C2',H2'1,H2'3,H2'2
+	Determining bond length parameters from element types for 'tmp.base-striped.mol2'.
+    Mol2 contains 14 atoms, 1 residues,
+  [loadcrd tmp.base-striped.mol2 name Base parm tmp.base-striped.mol2]
+	Reading 'tmp.base-striped.mol2' as Mol2
+	Loading trajectory 'tmp.base-striped.mol2' as 'Base'
+----- tmp.base-striped.mol2 (1-1, 1) -----
+  [dataset connect BackboneSugar headmask @C1']
+	Head atom mask: @C1'
+	1 sets.
+	Head atom# 21
+  [dataset connect Base tailmask @N9]
+	Tail atom mask: @N9
+	1 sets.
+	Tail atom# 1
+  [sequence Base BackboneSugar name Nucleotide]
+	No template(s) specified with 'lib'; using any loaded templates.
+	2 residue templates found:
+	No parameter set(s) specified with 'parmset'; using any loaded sets.
+	Main sequence: Base BackboneSugar
+	Output set name : Nucleotide
+	Unit 'Base' has ModXNA info.
+Warning: No sequence mode specified and ModXNA info detected; using old sequence mode.
+	Found 2 units.
+	Using the old 'sequence' routine compatible with modXNA.
+	Found 2 units.
+	Unit Base HEAD 0 TAIL 1
+	Unit BackboneSugar HEAD 21 TAIL 14
+	Sequence topology: 14 atoms, 1 res, box: None, 1 mol
+	Connect Base atom 1 to BackboneSugar atom 21
+  [change crdset Nucleotide mergeres firstres 1 lastres 2]
+	Using topology from COORDS set 'Nucleotide'
+	Originally 2 residues, merging 1-2, now 1 residues.
+  [change crdset Nucleotide resname from * to 2RA]
+	Using topology from COORDS set 'Nucleotide'
+	Changing residue RAA to 2RA
+  [change crdset Nucleotide oresnums of :1 min 1 max 1]
+	Using topology from COORDS set 'Nucleotide'
+	:1 selects 1 residues.
+	Original (output) res #s: 1 to 1 (1)
+	Changing original res# of residue 2RA:1 from 1 to 1
+  [crdout Nucleotide tmp.Nucleotide.mol2]
+	Using set 'Nucleotide'
+----- Nucleotide (1-1, 1) -----
+	Writing 'tmp.Nucleotide.mol2' as Mol2
+  'tmp.Nucleotide.mol2' is a Tripos Mol2 file, Parm Nucleotide: Writing 1 frames (1-Last, 1)
+100% Complete.
+TIME: Total execution time: 0.0141 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/prep to search path.
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib to search path.
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm to search path.
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd to search path.
+-s: Ignoring all leaprc startup files.
+-f: Source tmp.opt.tleap.
+
+Welcome to LEaP!
+Sourcing: ./tmp.opt.tleap
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.protein.ff19SB
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.protein.ff19SB done
+Log file: ./leap.log
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/parm19.dat
+Reading title:
+PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/frcmod.ff19SB
+Reading force field modification type file (frcmod)
+Reading title:
+ff19SB AA-specific backbone CMAPs for protein 07/25/2019
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/amino19.lib
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/aminoct12.lib
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/aminont12.lib
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.DNA.OL15
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.DNA.OL15 done
+Log file: ./leap.log
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/DNA.OL15.lib
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/parm10.dat
+Reading title:
+PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/frcmod.DNA.OL15
+Reading force field modification type file (frcmod)
+Reading title:
+OL15 force field for DNA (99bsc0-betaOL1-eps-zetaOL1-chiOL4) see http://ffol.upol.cz
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.RNA.OL3
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.RNA.OL3 done
+Log file: ./leap.log
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Note.
+Skipping parm10.dat: already loaded
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/RNA.lib
+Substituting map O5* -> O5'  for  O5* -> O5'
+Substituting map C5* -> C5'  for  C5* -> C5'
+Substituting map C4* -> C4'  for  C4* -> C4'
+Substituting map O4* -> O4'  for  O4* -> O4'
+Substituting map C3* -> C3'  for  C3* -> C3'
+Substituting map O3* -> O3'  for  O3* -> O3'
+Substituting map C2* -> C2'  for  C2* -> C2'
+Substituting map O2* -> O2'  for  O2* -> O2'
+Substituting map C1* -> C1'  for  C1* -> C1'
+Substituting map C5M -> C7  for  C5M -> C7
+Substituting map H1* -> H1'  for  H1* -> H1'
+Substituting map H2*1 -> H2'  for  H2*1 -> H2'
+Substituting map H2*2 -> H2''  for  H2*2 -> H2''
+Substituting map H2'1 -> H2'  for  H2'1 -> H2'
+Substituting map H2'2 -> H2''  for  H2'2 -> H2''
+Substituting map H3* -> H3'  for  H3* -> H3'
+Substituting map H4* -> H4'  for  H4* -> H4'
+Substituting map H5*1 -> H5'  for  H5*1 -> H5'
+Substituting map H5*2 -> H5''  for  H5*2 -> H5''
+Substituting map H5'1 -> H5'  for  H5'1 -> H5'
+Substituting map H5'2 -> H5''  for  H5'2 -> H5''
+Substituting map HO'2 -> HO2'  for  HO'2 -> HO2'
+Substituting map H5T -> HO5'  for  H5T -> HO5'
+Substituting map H3T -> HO3'  for  H3T -> HO3'
+Substituting map O1' -> O4'  for  O1' -> O4'
+Substituting map OA -> OP1  for  OA -> OP1
+Substituting map OB -> OP2  for  OB -> OP2
+Substituting map O1P -> OP1  for  O1P -> OP1
+Substituting map O2P -> OP2  for  O2P -> OP2
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.gaff
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.gaff done
+Log file: ./leap.log
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/gaff.dat
+Reading title:
+AMBER General Force Field for organic molecules (Version 1.81, May 2017)
+/home/bergonzoc/GIT/modxna.2026_12_08/dat added to file search path.
+Loading parameters: /home/bergonzoc/GIT/modxna.2026_12_08/dat/frcmod.modxna
+Reading force field modification type file (frcmod)
+Reading title:
+20241120 - modXNA extended version based on parameters for the 107 modified nucleosides in RNA: see ../cmd/leaprc.modrna08
+Loading Mol2 file: ./tmp.Nucleotide.mol2
+Reading MOLECULE named Cpptraj Generated mol2 file.
+Total unperturbed charge:  -1.000001
+Total perturbed charge:    -1.000001
+Checking 'x'....
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+The unperturbed charge of the unit (-1.000001) is not zero.
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+Close contact of 0.749 angstroms between nonbonded atoms N9 and H1'
+-------  .R<2RA 1>.A<N9 1> and .R<2RA 1>.A<H1' 51>
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+Close contact of 1.371 angstroms between nonbonded atoms C8 and O3'
+-------  .R<2RA 1>.A<C8 2> and .R<2RA 1>.A<O3' 37>
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+Close contact of 1.393 angstroms between nonbonded atoms H8 and C3'
+-------  .R<2RA 1>.A<H8 3> and .R<2RA 1>.A<C3' 32>
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+Close contact of 0.795 angstroms between nonbonded atoms H8 and O3'
+-------  .R<2RA 1>.A<H8 3> and .R<2RA 1>.A<O3' 37>
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+Close contact of 0.348 angstroms between nonbonded atoms O5' and H5'2
+-------  .R<2RA 1>.A<O5' 18> and .R<2RA 1>.A<H5'2 53>
+Checking parameters for unit 'x'.
+Checking for bond parameters.
+Checking for angle parameters.
+check:  Warnings: 6
+Unit is OK.
+Checking Unit.
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+The unperturbed charge of the unit (-1.000001) is not zero.
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Note.
+Ignoring the warning from Unit Checking.
+
+Building topology.
+Building atom parameters.
+Building bond parameters.
+Building angle parameters.
+Building proper torsion parameters.
+Building improper torsion parameters.
+ total 7 improper torsions applied
+Building H-Bond parameters.
+Incorporating Non-Bonded adjustments.
+Not Marking per-residue atom chain types.
+Marking per-residue atom chain types.
+  (Residues lacking connect0/connect1 - 
+   these don't have chain types marked:
+
+	res	total affected
+
+	2RA	1
+  )
+ (no restraints)
+	Quit
+
+Exiting LEaP: Errors = 0; Warnings = 7; Notes = 2.
+   > Running GB optimization
+
+CPPTRAJ: Trajectory Analysis. V7.12.5 (GitHub)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/09/26 14:56:41
+| Available memory: 6.457 GB
+
+	Reading 'tmp.opt.topo' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+	Reading 'tmp.opt.ncrst' as Amber Restart
+	Writing 'tmp.opt.pdb' as PDB
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: tmp.opt.topo, 53 atoms, 1 res, box: None, 1 mol
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'tmp.opt.ncrst' is an AMBER restart file, no velocities, Parm tmp.opt.topo (reading 1 of 1)
+  Coordinate processing will occur on 1 frames.
+
+OUTPUT TRAJECTORIES (1 total):
+  'tmp.opt.pdb' (1 frames) is a PDB file
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTIVE OUTPUT TRAJECTORIES (1):
+  tmp.opt.pdb (coordinates)
+----- tmp.opt.ncrst (1-1, 1) -----
+100% Complete.
+
+Read 1 frames and processed 1 frames.
+TIME: Avg. throughput= 1293.6611 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  1.55%)
+TIME:		Trajectory Process : 0.0008 s ( 63.21%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s (  0.00%)
+TIME:		Other              : 0.0004 s (  0.35%)
+TIME:	Run Total 0.0012 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 0.0083 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+
+CPPTRAJ: Trajectory Analysis. V7.12.5 (GitHub)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/09/26 14:56:41
+| Available memory: 6.456 GB
+
+	Reading 'tmp.opt.topo' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+	Reading 'tmp.opt.ncrst' as Amber Restart
+	Writing 'tmp.opt.mol2' as Mol2
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: tmp.opt.topo, 53 atoms, 1 res, box: None, 1 mol
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'tmp.opt.ncrst' is an AMBER restart file, no velocities, Parm tmp.opt.topo (reading 1 of 1)
+  Coordinate processing will occur on 1 frames.
+
+OUTPUT TRAJECTORIES (1 total):
+  'tmp.opt.mol2' (1 frames) is a Tripos Mol2 file
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTIVE OUTPUT TRAJECTORIES (1):
+  tmp.opt.mol2 (coordinates)
+----- tmp.opt.ncrst (1-1, 1) -----
+100% Complete.
+
+Read 1 frames and processed 1 frames.
+TIME: Avg. throughput= 1644.7368 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  3.29%)
+TIME:		Trajectory Process : 0.0006 s ( 62.49%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s (  0.10%)
+TIME:		Other              : 0.0003 s (  0.34%)
+TIME:	Run Total 0.0010 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 0.0081 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/prep to search path.
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib to search path.
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm to search path.
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd to search path.
+-s: Ignoring all leaprc startup files.
+-f: Source tmp.lib.tleap.
+
+Welcome to LEaP!
+Sourcing: ./tmp.lib.tleap
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.protein.ff19SB
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.protein.ff19SB done
+Log file: ./leap.log
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/parm19.dat
+Reading title:
+PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/frcmod.ff19SB
+Reading force field modification type file (frcmod)
+Reading title:
+ff19SB AA-specific backbone CMAPs for protein 07/25/2019
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/amino19.lib
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/aminoct12.lib
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/aminont12.lib
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.DNA.OL15
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.DNA.OL15 done
+Log file: ./leap.log
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/DNA.OL15.lib
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/parm10.dat
+Reading title:
+PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/frcmod.DNA.OL15
+Reading force field modification type file (frcmod)
+Reading title:
+OL15 force field for DNA (99bsc0-betaOL1-eps-zetaOL1-chiOL4) see http://ffol.upol.cz
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.gaff
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.gaff done
+Log file: ./leap.log
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/gaff.dat
+Reading title:
+AMBER General Force Field for organic molecules (Version 1.81, May 2017)
+/home/bergonzoc/GIT/modxna.2026_12_08/dat added to file search path.
+Loading parameters: /home/bergonzoc/GIT/modxna.2026_12_08/dat/frcmod.modxna
+Reading force field modification type file (frcmod)
+Reading title:
+20241120 - modXNA extended version based on parameters for the 107 modified nucleosides in RNA: see ../cmd/leaprc.modrna08
+Loading Mol2 file: ./tmp.opt.mol2
+Reading MOLECULE named Cpptraj Generated mol2 file.
+The value must be of the type: String
+ Creating 2RA.lib
+Building topology.
+Building atom parameters.
+	Quit
+
+Exiting LEaP: Errors = 0; Warnings = 0; Notes = 0.
+
+====== modXNA Summary ======
+Input file:     in.modxna
+Residue name:   2RA
+5' capped:      0
+3' capped:      0
+HEAD atom:      P (atom #: 15)
+TAIL atom:      O3' (atom #: 37)
+----------------------------
+Input content:
+  RPO 2RP RAA
+
+============================
+-------------------------------------------------
+-----               modXNA                  -----
+----- Modified nucleotide residue Generator -----
+-------------------------------------------------
+modXNA.sh Version 1.9.3
+CPPTRAJ version 7.12.5 detected.
+  INPUT FILE: in.modxna
+  DAT DIR   : /home/bergonzoc/GIT/modxna.2026_12_08
+  Reading input from file: in.modxna
+  ===========================================================
+  New residue number : 1
+  New residue name is: 2RG
+  + [32mBackbone:[39m RPO
+  + [32mSugar:[39m 2RP
+  + [32mBase:[39m RGG
+  ===========================================================
+  + Checking masks from fragments... 
+  + [32mBackbone head atom to link:[39m RPO @P
+  + [32mBackbone head atoms to strip:[39m RPO @O3',C3,H31,H32,H33
+  + [32mBackbone tail atom to link:[39m RPO @O5'
+  + [32mBackbone tail atoms to strip:[39m RPO @C5',H5'1,H5'2,H5'3
+
+  + [32mBase head atom to link:[39m RGG @N9
+  + [32mBase head atoms to strip:[39m RGG @C1',H1',O4',HHO4,C2',H2'1,H2'3,H2'2
+
+  + [32mSugar head atom to link:[39m 2RP @C5'
+  + [32mSugar head atoms to strip:[39m 2RP @O5',HO5'
+  + [32mSugar tail atom to link:[39m 2RP @O3'
+  + [32mSugar tail atoms to strip:[39m 2RP @HO3'
+  + [32mSugar anchor atom to link:[39m 2RP @C1'
+  + [32mSugar anchor atoms to strip:[39m 2RP @H101,H102,H103,C10
+Replacing sugar O3' -0.726915 with backbone OP3 -0.5232
+Replacing sugar C1' 0.372875 with base C1' 0.019100
+Replacing sugar H1' -0.000851 with base H1' 0.200600
+Has mods: 1  Base has mods: 0  Sugar has mods: 1
+Applying JCC to sugar
+
+CPPTRAJ: Trajectory Analysis. V7.12.5 (GitHub)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/09/26 14:56:42
+| Available memory: 3.039 GB
+
+INPUT: Reading input from 'tmp.cpptraj.sugarmod.in'
+  [parm tmp.sugar.mol2]
+	Reading 'tmp.sugar.mol2' as Mol2 File
+    Reading Mol2 file tmp.sugar.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: 2RP
+	Head        : @C5'
+	HeadStrip   : @O5',HO5'
+	Tail        : @O3'
+	TailStrip   : @HO3'
+	Anchor      : @C1'
+	AnchorStrip : @H101,H102,H103,C10
+	Determining bond length parameters from element types for 'tmp.sugar.mol2'.
+    Mol2 contains 42 atoms, 1 residues,
+  [loadcrd tmp.sugar.mol2 name sugarfragment]
+	Reading 'tmp.sugar.mol2' as Mol2
+	Loading trajectory 'tmp.sugar.mol2' as 'sugarfragment'
+----- tmp.sugar.mol2 (1-1, 1) -----
+  [change crdset sugarfragment charge by -0.1750 of @C3']
+	Using topology from COORDS set 'sugarfragment'
+	Mask [@C3'] corresponds to 1 atoms.
+	Changing charge of atom ':1@C3'' by -0.175 to -0.028299
+  [change crdset sugarfragment charge by 0.1750 of @H3']
+	Using topology from COORDS set 'sugarfragment'
+	Mask [@H3'] corresponds to 1 atoms.
+	Changing charge of atom ':1@H3'' by 0.175 to 0.159118
+  [change crdset sugarfragment charge by -0.2000 of @C5']
+	Using topology from COORDS set 'sugarfragment'
+	Mask [@C5'] corresponds to 1 atoms.
+	Changing charge of atom ':1@C5'' by -0.2 to 0.037571
+  [change crdset sugarfragment charge by 0.100 of @H5']
+	Using topology from COORDS set 'sugarfragment'
+Warning: Mask '@H5'' selects no atoms.
+  [change crdset sugarfragment charge by 0.100 of @H5'']
+	Using topology from COORDS set 'sugarfragment'
+Warning: Mask '@H5''' selects no atoms.
+  [crdout sugarfragment tmp2.sugar.mol2]
+	Using set 'sugarfragment'
+----- sugarfragment (1-1, 1) -----
+	Writing 'tmp2.sugar.mol2' as Mol2
+	ModXNA data present and no title set; writing ModXNA metadata in title.
+  'tmp2.sugar.mol2' is a Tripos Mol2 file, Parm tmp.sugar.mol2: Writing 1 frames (1-Last, 1)
+100% Complete.
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+Warning: No input trajectories specified.
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (1 total):
+	sugarfragment "sugarfragment" (coordinates), size is 1 (0.580 kB)
+    Total data set memory usage is at least 0.580 kB
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.00%)
+TIME:		Trajectory Process : 0.0000 s (  0.00%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  3.03%)
+TIME:		Data File Write    : 0.0000 s ( 48.48%)
+TIME:		Other              : 0.0000 s (  0.48%)
+TIME:	Run Total 0.0000 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 0.0087 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+
+CPPTRAJ: Trajectory Analysis. V7.12.5 (GitHub)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/09/26 14:56:42
+| Available memory: 3.014 GB
+
+INPUT: Reading input from 'tmp.strip.cpptraj'
+  [parm tmp.bb.mol2 name backbone]
+	Reading 'tmp.bb.mol2' as Mol2 File
+    Reading Mol2 file tmp.bb.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: RPO
+	Head        : @P
+	HeadStrip   : @O3',C3,H31,H32,H33
+	Tail        : @O5'
+	TailStrip   : @C5',H5'1,H5'2,H5'3
+	Determining bond length parameters from element types for 'tmp.bb.mol2'.
+    Mol2 contains 13 atoms, 1 residues,
+  [trajin tmp.bb.mol2 parm backbone]
+	Reading 'tmp.bb.mol2' as Mol2
+  [strip @O3',C3,H31,H32,H33]
+    STRIP: Stripping atoms in mask [@O3',C3,H31,H32,H33]
+  [strip @C5',H5'1,H5'2,H5'3 charge -0.8832]
+    STRIP: Stripping atoms in mask [@C5',H5'1,H5'2,H5'3]
+	Total charge of remaining atoms will be scaled to -0.8832
+  [trajout tmp.backbone-striped.mol2 mol2]
+	Writing 'tmp.backbone-striped.mol2' as Mol2
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: backbone tmp.bb.mol2, 13 atoms, 1 res, box: None, 1 mol
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'tmp.bb.mol2' is a Tripos Mol2 file, Parm tmp.bb.mol2 (reading 1 of 1)
+  Coordinate processing will occur on 1 frames.
+
+OUTPUT TRAJECTORIES (1 total):
+  'tmp.backbone-striped.mol2' (1 frames) is a Tripos Mol2 file
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'tmp.bb.mol2' (2 actions):
+  0: [strip @O3',C3,H31,H32,H33]
+	Stripping 5 atoms.
+	Stripped topology: 8 atoms, 1 res, box: None, 1 mol
+  1: [strip @C5',H5'1,H5'2,H5'3 charge -0.8832]
+	Stripping 4 atoms.
+	Stripped topology: 4 atoms, 1 res, box: None, 1 mol
+	ModXNA data present and no title set; writing ModXNA metadata in title.
+.....................................................
+ACTIVE OUTPUT TRAJECTORIES (1):
+  tmp.backbone-striped.mol2 (coordinates)
+----- tmp.bb.mol2 (1-1, 1) -----
+100% Complete.
+
+Read 1 frames and processed 1 frames.
+TIME: Avg. throughput= 1215.0668 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  1.02%)
+TIME:		Trajectory Process : 0.0008 s ( 69.98%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s (  0.09%)
+TIME:		Other              : 0.0003 s (  0.29%)
+TIME:	Run Total 0.0012 s
+---------- RUN END ---------------------------------------------------
+  [clear all]
+	Clearing Actions.
+	Clearing input trajectories/ensembles.
+	Clearing reference coordinates.
+	Clearing output trajectories.
+	Clearing topologies.
+	Clearing Analyses.
+	Clearing data files.
+	Clearing data sets.
+  [parm tmp2.sugar.mol2 name sugar]
+	Reading 'tmp2.sugar.mol2' as Mol2 File
+    Reading Mol2 file tmp2.sugar.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: 2RP
+	Head        : @C5'
+	HeadStrip   : @O5',HO5'
+	Tail        : @O3'
+	TailStrip   : @HO3'
+	Anchor      : @C1'
+	AnchorStrip : @H101,H102,H103,C10
+	Determining bond length parameters from element types for 'tmp2.sugar.mol2'.
+    Mol2 contains 42 atoms, 1 residues,
+  [trajin tmp2.sugar.mol2 parm sugar]
+	Reading 'tmp2.sugar.mol2' as Mol2
+  [strip @HO3']
+    STRIP: Stripping atoms in mask [@HO3']
+  [strip @H101,H102,H103,C10]
+    STRIP: Stripping atoms in mask [@H101,H102,H103,C10]
+  [strip @O5',HO5' charge -0.01191]
+    STRIP: Stripping atoms in mask [@O5',HO5']
+	Total charge of remaining atoms will be scaled to -0.01191
+  [trajout tmp.sugar-striped.mol2 mol2]
+	Writing 'tmp.sugar-striped.mol2' as Mol2
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: sugar tmp2.sugar.mol2, 42 atoms, 1 res, box: None, 1 mol
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'tmp2.sugar.mol2' is a Tripos Mol2 file, Parm tmp2.sugar.mol2 (reading 1 of 1)
+  Coordinate processing will occur on 1 frames.
+
+OUTPUT TRAJECTORIES (1 total):
+  'tmp.sugar-striped.mol2' (1 frames) is a Tripos Mol2 file
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'tmp2.sugar.mol2' (3 actions):
+  0: [strip @HO3']
+	Stripping 1 atoms.
+	Stripped topology: 41 atoms, 1 res, box: None, 1 mol
+  1: [strip @H101,H102,H103,C10]
+	Stripping 4 atoms.
+	Stripped topology: 37 atoms, 1 res, box: None, 1 mol
+  2: [strip @O5',HO5' charge -0.01191]
+	Stripping 2 atoms.
+	Stripped topology: 35 atoms, 1 res, box: None, 1 mol
+	ModXNA data present and no title set; writing ModXNA metadata in title.
+.....................................................
+ACTIVE OUTPUT TRAJECTORIES (1):
+  tmp.sugar-striped.mol2 (coordinates)
+----- tmp2.sugar.mol2 (1-1, 1) -----
+100% Complete.
+
+Read 1 frames and processed 1 frames.
+TIME: Avg. throughput= 946.9697 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.52%)
+TIME:		Trajectory Process : 0.0011 s ( 78.34%)
+TIME:		Action Post        : 0.0000 s (  0.07%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s (  0.00%)
+TIME:		Other              : 0.0003 s (  0.21%)
+TIME:	Run Total 0.0013 s
+---------- RUN END ---------------------------------------------------
+  [clear all]
+	Clearing Actions.
+	Clearing input trajectories/ensembles.
+	Clearing reference coordinates.
+	Clearing output trajectories.
+	Clearing topologies.
+	Clearing Analyses.
+	Clearing data files.
+	Clearing data sets.
+  [parm tmp2.base.mol2 name base]
+	Reading 'tmp2.base.mol2' as Mol2 File
+    Reading Mol2 file tmp2.base.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: RGG
+	Head        : @N9
+	HeadStrip   : @C1',H1',O4',HHO4,C2',H2'1,H2'3,H2'2
+	Determining bond length parameters from element types for 'tmp2.base.mol2'.
+    Mol2 contains 23 atoms, 1 residues,
+  [trajin tmp2.base.mol2 parm base]
+	Reading 'tmp2.base.mol2' as Mol2
+  [strip @C1',H1',O4',HHO4,C2',H2'1,H2'3,H2'2 charge -0.10489]
+    STRIP: Stripping atoms in mask [@C1',H1',O4',HHO4,C2',H2'1,H2'3,H2'2]
+	Total charge of remaining atoms will be scaled to -0.10489
+  [trajout tmp.base-striped.mol2 mol2]
+	Writing 'tmp.base-striped.mol2' as Mol2
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: base tmp2.base.mol2, 23 atoms, 1 res, box: None, 1 mol
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'tmp2.base.mol2' is a Tripos Mol2 file, Parm tmp2.base.mol2 (reading 1 of 1)
+  Coordinate processing will occur on 1 frames.
+
+OUTPUT TRAJECTORIES (1 total):
+  'tmp.base-striped.mol2' (1 frames) is a Tripos Mol2 file
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'tmp2.base.mol2' (1 actions):
+  0: [strip @C1',H1',O4',HHO4,C2',H2'1,H2'3,H2'2 charge -0.10489]
+	Stripping 8 atoms.
+	Stripped topology: 15 atoms, 1 res, box: None, 1 mol
+	ModXNA data present and no title set; writing ModXNA metadata in title.
+.....................................................
+ACTIVE OUTPUT TRAJECTORIES (1):
+  tmp.base-striped.mol2 (coordinates)
+----- tmp2.base.mol2 (1-1, 1) -----
+100% Complete.
+
+Read 1 frames and processed 1 frames.
+TIME: Avg. throughput= 1307.1895 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.79%)
+TIME:		Trajectory Process : 0.0008 s ( 75.59%)
+TIME:		Action Post        : 0.0000 s (  0.10%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s (  0.10%)
+TIME:		Other              : 0.0002 s (  0.23%)
+TIME:	Run Total 0.0010 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 0.0203 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+
+CPPTRAJ: Trajectory Analysis. V7.12.5 (GitHub)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/09/26 14:56:42
+| Available memory: 3.392 GB
+
+INPUT: Reading input from 'tmp.combine.cpptraj'
+  [parm tmp.sugar-striped.mol2]
+	Reading 'tmp.sugar-striped.mol2' as Mol2 File
+    Reading Mol2 file tmp.sugar-striped.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: 2RP
+	Head        : @C5'
+	HeadStrip   : @O5',HO5'
+	Tail        : @O3'
+	TailStrip   : @HO3'
+	Anchor      : @C1'
+	AnchorStrip : @H101,H102,H103,C10
+	Determining bond length parameters from element types for 'tmp.sugar-striped.mol2'.
+    Mol2 contains 35 atoms, 1 residues,
+  [loadcrd tmp.sugar-striped.mol2 name Sugar parm tmp.sugar-striped.mol2]
+	Reading 'tmp.sugar-striped.mol2' as Mol2
+	Loading trajectory 'tmp.sugar-striped.mol2' as 'Sugar'
+----- tmp.sugar-striped.mol2 (1-1, 1) -----
+  [parm tmp.backbone-striped.mol2]
+	Reading 'tmp.backbone-striped.mol2' as Mol2 File
+    Reading Mol2 file tmp.backbone-striped.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: RPO
+	Head        : @P
+	HeadStrip   : @O3',C3,H31,H32,H33
+	Tail        : @O5'
+	TailStrip   : @C5',H5'1,H5'2,H5'3
+	Determining bond length parameters from element types for 'tmp.backbone-striped.mol2'.
+    Mol2 contains 4 atoms, 1 residues,
+  [loadcrd tmp.backbone-striped.mol2 name Backbone parm tmp.backbone-striped.mol2]
+	Reading 'tmp.backbone-striped.mol2' as Mol2
+	Loading trajectory 'tmp.backbone-striped.mol2' as 'Backbone'
+----- tmp.backbone-striped.mol2 (1-1, 1) -----
+  [dataset connect Sugar headmask @C5']
+	Head atom mask: @C5'
+	1 sets.
+	Head atom# 18
+  [dataset connect Backbone tailmask @O5']
+	Tail atom mask: @O5'
+	1 sets.
+	Tail atom# 4
+  [sequence Backbone Sugar name BackboneSugar]
+	No template(s) specified with 'lib'; using any loaded templates.
+	2 residue templates found:
+	No parameter set(s) specified with 'parmset'; using any loaded sets.
+	Main sequence: Backbone Sugar
+	Output set name : BackboneSugar
+	Unit 'Backbone' has ModXNA info.
+Warning: No sequence mode specified and ModXNA info detected; using old sequence mode.
+	Unit 'Sugar' has ModXNA info.
+	Found 2 units.
+	Using the old 'sequence' routine compatible with modXNA.
+	Found 2 units.
+	Unit Backbone HEAD 0 TAIL 4
+	Unit Sugar HEAD 18 TAIL 4
+	Sequence topology: 4 atoms, 1 res, box: None, 1 mol
+	Connect Backbone atom 4 to Sugar atom 18
+  [change crdset BackboneSugar mergeres firstres 1 lastres 2]
+	Using topology from COORDS set 'BackboneSugar'
+	Originally 2 residues, merging 1-2, now 1 residues.
+  [change crdset BackboneSugar resname from * to 2RG]
+	Using topology from COORDS set 'BackboneSugar'
+	Changing residue RPO to 2RG
+  [change crdset BackboneSugar oresnums of :1 min 1 max 1]
+	Using topology from COORDS set 'BackboneSugar'
+	:1 selects 1 residues.
+	Original (output) res #s: 1 to 1 (1)
+	Changing original res# of residue 2RG:1 from 1 to 1
+  [crdout BackboneSugar tmp.BackboneSugar.mol2]
+	Using set 'BackboneSugar'
+----- BackboneSugar (1-1, 1) -----
+	Writing 'tmp.BackboneSugar.mol2' as Mol2
+  'tmp.BackboneSugar.mol2' is a Tripos Mol2 file, Parm BackboneSugar: Writing 1 frames (1-Last, 1)
+100% Complete.
+TIME: Total execution time: 0.0102 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+
+CPPTRAJ: Trajectory Analysis. V7.12.5 (GitHub)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/09/26 14:56:42
+| Available memory: 3.718 GB
+
+INPUT: Reading input from 'tmp.combine.cpptraj'
+  [parm tmp.BackboneSugar.mol2]
+	Reading 'tmp.BackboneSugar.mol2' as Mol2 File
+    Reading Mol2 file tmp.BackboneSugar.mol2 as topology file.
+	Determining bond length parameters from element types for 'tmp.BackboneSugar.mol2'.
+    Mol2 contains 39 atoms, 1 residues,
+  [loadcrd tmp.BackboneSugar.mol2 name BackboneSugar parm tmp.BackboneSugar.mol2]
+	Reading 'tmp.BackboneSugar.mol2' as Mol2
+	Loading trajectory 'tmp.BackboneSugar.mol2' as 'BackboneSugar'
+----- tmp.BackboneSugar.mol2 (1-1, 1) -----
+  [parm tmp.base-striped.mol2]
+	Reading 'tmp.base-striped.mol2' as Mol2 File
+    Reading Mol2 file tmp.base-striped.mol2 as topology file.
+	Mol2 file has ModXNA info:
+	Fragment: RGG
+	Head        : @N9
+	HeadStrip   : @C1',H1',O4',HHO4,C2',H2'1,H2'3,H2'2
+	Determining bond length parameters from element types for 'tmp.base-striped.mol2'.
+    Mol2 contains 15 atoms, 1 residues,
+  [loadcrd tmp.base-striped.mol2 name Base parm tmp.base-striped.mol2]
+	Reading 'tmp.base-striped.mol2' as Mol2
+	Loading trajectory 'tmp.base-striped.mol2' as 'Base'
+----- tmp.base-striped.mol2 (1-1, 1) -----
+  [dataset connect BackboneSugar headmask @C1']
+	Head atom mask: @C1'
+	1 sets.
+	Head atom# 21
+  [dataset connect Base tailmask @N9]
+	Tail atom mask: @N9
+	1 sets.
+	Tail atom# 1
+  [sequence Base BackboneSugar name Nucleotide]
+	No template(s) specified with 'lib'; using any loaded templates.
+	2 residue templates found:
+	No parameter set(s) specified with 'parmset'; using any loaded sets.
+	Main sequence: Base BackboneSugar
+	Output set name : Nucleotide
+	Unit 'Base' has ModXNA info.
+Warning: No sequence mode specified and ModXNA info detected; using old sequence mode.
+	Found 2 units.
+	Using the old 'sequence' routine compatible with modXNA.
+	Found 2 units.
+	Unit Base HEAD 0 TAIL 1
+	Unit BackboneSugar HEAD 21 TAIL 15
+	Sequence topology: 15 atoms, 1 res, box: None, 1 mol
+	Connect Base atom 1 to BackboneSugar atom 21
+  [change crdset Nucleotide mergeres firstres 1 lastres 2]
+	Using topology from COORDS set 'Nucleotide'
+Warning: In merge of residues 1-2, duplicate atom name :1@H22 (:2@H22)
+	Originally 2 residues, merging 1-2, now 1 residues.
+  [change crdset Nucleotide resname from * to 2RG]
+	Using topology from COORDS set 'Nucleotide'
+	Changing residue RGG to 2RG
+  [change crdset Nucleotide oresnums of :1 min 1 max 1]
+	Using topology from COORDS set 'Nucleotide'
+	:1 selects 1 residues.
+	Original (output) res #s: 1 to 1 (1)
+	Changing original res# of residue 2RG:1 from 1 to 1
+  [crdout Nucleotide tmp.Nucleotide.mol2]
+	Using set 'Nucleotide'
+----- Nucleotide (1-1, 1) -----
+	Writing 'tmp.Nucleotide.mol2' as Mol2
+  'tmp.Nucleotide.mol2' is a Tripos Mol2 file, Parm Nucleotide: Writing 1 frames (1-Last, 1)
+100% Complete.
+TIME: Total execution time: 0.0171 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/prep to search path.
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib to search path.
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm to search path.
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd to search path.
+-s: Ignoring all leaprc startup files.
+-f: Source tmp.opt.tleap.
+
+Welcome to LEaP!
+Sourcing: ./tmp.opt.tleap
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.protein.ff19SB
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.protein.ff19SB done
+Log file: ./leap.log
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/parm19.dat
+Reading title:
+PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/frcmod.ff19SB
+Reading force field modification type file (frcmod)
+Reading title:
+ff19SB AA-specific backbone CMAPs for protein 07/25/2019
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/amino19.lib
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/aminoct12.lib
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/aminont12.lib
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.DNA.OL15
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.DNA.OL15 done
+Log file: ./leap.log
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/DNA.OL15.lib
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/parm10.dat
+Reading title:
+PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/frcmod.DNA.OL15
+Reading force field modification type file (frcmod)
+Reading title:
+OL15 force field for DNA (99bsc0-betaOL1-eps-zetaOL1-chiOL4) see http://ffol.upol.cz
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.RNA.OL3
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.RNA.OL3 done
+Log file: ./leap.log
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Note.
+Skipping parm10.dat: already loaded
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/RNA.lib
+Substituting map O5* -> O5'  for  O5* -> O5'
+Substituting map C5* -> C5'  for  C5* -> C5'
+Substituting map C4* -> C4'  for  C4* -> C4'
+Substituting map O4* -> O4'  for  O4* -> O4'
+Substituting map C3* -> C3'  for  C3* -> C3'
+Substituting map O3* -> O3'  for  O3* -> O3'
+Substituting map C2* -> C2'  for  C2* -> C2'
+Substituting map O2* -> O2'  for  O2* -> O2'
+Substituting map C1* -> C1'  for  C1* -> C1'
+Substituting map C5M -> C7  for  C5M -> C7
+Substituting map H1* -> H1'  for  H1* -> H1'
+Substituting map H2*1 -> H2'  for  H2*1 -> H2'
+Substituting map H2*2 -> H2''  for  H2*2 -> H2''
+Substituting map H2'1 -> H2'  for  H2'1 -> H2'
+Substituting map H2'2 -> H2''  for  H2'2 -> H2''
+Substituting map H3* -> H3'  for  H3* -> H3'
+Substituting map H4* -> H4'  for  H4* -> H4'
+Substituting map H5*1 -> H5'  for  H5*1 -> H5'
+Substituting map H5*2 -> H5''  for  H5*2 -> H5''
+Substituting map H5'1 -> H5'  for  H5'1 -> H5'
+Substituting map H5'2 -> H5''  for  H5'2 -> H5''
+Substituting map HO'2 -> HO2'  for  HO'2 -> HO2'
+Substituting map H5T -> HO5'  for  H5T -> HO5'
+Substituting map H3T -> HO3'  for  H3T -> HO3'
+Substituting map O1' -> O4'  for  O1' -> O4'
+Substituting map OA -> OP1  for  OA -> OP1
+Substituting map OB -> OP2  for  OB -> OP2
+Substituting map O1P -> OP1  for  O1P -> OP1
+Substituting map O2P -> OP2  for  O2P -> OP2
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.gaff
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.gaff done
+Log file: ./leap.log
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/gaff.dat
+Reading title:
+AMBER General Force Field for organic molecules (Version 1.81, May 2017)
+/home/bergonzoc/GIT/modxna.2026_12_08/dat added to file search path.
+Loading parameters: /home/bergonzoc/GIT/modxna.2026_12_08/dat/frcmod.modxna
+Reading force field modification type file (frcmod)
+Reading title:
+20241120 - modXNA extended version based on parameters for the 107 modified nucleosides in RNA: see ../cmd/leaprc.modrna08
+Loading Mol2 file: ./tmp.Nucleotide.mol2
+Reading MOLECULE named Cpptraj Generated mol2 file.
+Total unperturbed charge:  -0.999998
+Total perturbed charge:    -0.999998
+Checking 'x'....
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+The unperturbed charge of the unit (-0.999998) is not zero.
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+Close contact of 0.749 angstroms between nonbonded atoms N9 and H1'
+-------  .R<2RG 1>.A<N9 1> and .R<2RG 1>.A<H1' 52>
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+Close contact of 1.369 angstroms between nonbonded atoms C8 and O3'
+-------  .R<2RG 1>.A<C8 2> and .R<2RG 1>.A<O3' 38>
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+Close contact of 1.397 angstroms between nonbonded atoms H8 and C3'
+-------  .R<2RG 1>.A<H8 3> and .R<2RG 1>.A<C3' 33>
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+Close contact of 0.791 angstroms between nonbonded atoms H8 and O3'
+-------  .R<2RG 1>.A<H8 3> and .R<2RG 1>.A<O3' 38>
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+Close contact of 0.348 angstroms between nonbonded atoms O5' and H5'2
+-------  .R<2RG 1>.A<O5' 19> and .R<2RG 1>.A<H5'2 54>
+Checking parameters for unit 'x'.
+Checking for bond parameters.
+Checking for angle parameters.
+check:  Warnings: 6
+Unit is OK.
+Checking Unit.
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Warning!
+The unperturbed charge of the unit (-0.999998) is not zero.
+
+/home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/bin/teLeap: Note.
+Ignoring the warning from Unit Checking.
+
+Building topology.
+Building atom parameters.
+Building bond parameters.
+Building angle parameters.
+Building proper torsion parameters.
+Building improper torsion parameters.
+ total 8 improper torsions applied
+Building H-Bond parameters.
+Incorporating Non-Bonded adjustments.
+Not Marking per-residue atom chain types.
+Marking per-residue atom chain types.
+  (Residues lacking connect0/connect1 - 
+   these don't have chain types marked:
+
+	res	total affected
+
+	2RG	1
+  )
+ (no restraints)
+	Quit
+
+Exiting LEaP: Errors = 0; Warnings = 7; Notes = 2.
+   > Running GB optimization
+
+CPPTRAJ: Trajectory Analysis. V7.12.5 (GitHub)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/09/26 14:56:45
+| Available memory: 6.744 GB
+
+	Reading 'tmp.opt.topo' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+Warning: 'tmp.opt.topo': In residue 2RG:1 duplicate atom name detected: H22
+	Reading 'tmp.opt.ncrst' as Amber Restart
+	Writing 'tmp.opt.pdb' as PDB
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: tmp.opt.topo, 54 atoms, 1 res, box: None, 1 mol
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'tmp.opt.ncrst' is an AMBER restart file, no velocities, Parm tmp.opt.topo (reading 1 of 1)
+  Coordinate processing will occur on 1 frames.
+
+OUTPUT TRAJECTORIES (1 total):
+  'tmp.opt.pdb' (1 frames) is a PDB file
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTIVE OUTPUT TRAJECTORIES (1):
+  tmp.opt.pdb (coordinates)
+----- tmp.opt.ncrst (1-1, 1) -----
+100% Complete.
+
+Read 1 frames and processed 1 frames.
+TIME: Avg. throughput= 870.3220 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  1.67%)
+TIME:		Trajectory Process : 0.0011 s ( 68.52%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s (  0.06%)
+TIME:		Other              : 0.0005 s (  0.30%)
+TIME:	Run Total 0.0017 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 0.0085 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+
+CPPTRAJ: Trajectory Analysis. V7.12.5 (GitHub)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/09/26 14:56:45
+| Available memory: 6.745 GB
+
+	Reading 'tmp.opt.topo' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+Warning: 'tmp.opt.topo': In residue 2RG:1 duplicate atom name detected: H22
+	Reading 'tmp.opt.ncrst' as Amber Restart
+	Writing 'tmp.opt.mol2' as Mol2
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: tmp.opt.topo, 54 atoms, 1 res, box: None, 1 mol
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'tmp.opt.ncrst' is an AMBER restart file, no velocities, Parm tmp.opt.topo (reading 1 of 1)
+  Coordinate processing will occur on 1 frames.
+
+OUTPUT TRAJECTORIES (1 total):
+  'tmp.opt.mol2' (1 frames) is a Tripos Mol2 file
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTIVE OUTPUT TRAJECTORIES (1):
+  tmp.opt.mol2 (coordinates)
+----- tmp.opt.ncrst (1-1, 1) -----
+100% Complete.
+
+Read 1 frames and processed 1 frames.
+TIME: Avg. throughput= 1412.4294 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  1.50%)
+TIME:		Trajectory Process : 0.0007 s ( 58.80%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s (  0.08%)
+TIME:		Other              : 0.0005 s (  0.40%)
+TIME:	Run Total 0.0012 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 0.0070 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/prep to search path.
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib to search path.
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm to search path.
+-I: Adding /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd to search path.
+-s: Ignoring all leaprc startup files.
+-f: Source tmp.lib.tleap.
+
+Welcome to LEaP!
+Sourcing: ./tmp.lib.tleap
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.protein.ff19SB
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.protein.ff19SB done
+Log file: ./leap.log
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/parm19.dat
+Reading title:
+PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/frcmod.ff19SB
+Reading force field modification type file (frcmod)
+Reading title:
+ff19SB AA-specific backbone CMAPs for protein 07/25/2019
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/amino19.lib
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/aminoct12.lib
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/aminont12.lib
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.DNA.OL15
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.DNA.OL15 done
+Log file: ./leap.log
+Loading library: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/lib/DNA.OL15.lib
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/parm10.dat
+Reading title:
+PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/frcmod.DNA.OL15
+Reading force field modification type file (frcmod)
+Reading title:
+OL15 force field for DNA (99bsc0-betaOL1-eps-zetaOL1-chiOL4) see http://ffol.upol.cz
+----- Source: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.gaff
+----- Source of /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/cmd/leaprc.gaff done
+Log file: ./leap.log
+Loading parameters: /home/bergonzoc/Programs/amber/26/gcc_11.2.1-cuda_11.6-mpich_4.3.2/dat/leap/parm/gaff.dat
+Reading title:
+AMBER General Force Field for organic molecules (Version 1.81, May 2017)
+/home/bergonzoc/GIT/modxna.2026_12_08/dat added to file search path.
+Loading parameters: /home/bergonzoc/GIT/modxna.2026_12_08/dat/frcmod.modxna
+Reading force field modification type file (frcmod)
+Reading title:
+20241120 - modXNA extended version based on parameters for the 107 modified nucleosides in RNA: see ../cmd/leaprc.modrna08
+Loading Mol2 file: ./tmp.opt.mol2
+Reading MOLECULE named Cpptraj Generated mol2 file.
+The value must be of the type: String
+ Creating 2RG.lib
+Building topology.
+Building atom parameters.
+	Quit
+
+Exiting LEaP: Errors = 0; Warnings = 0; Notes = 0.
+
+====== modXNA Summary ======
+Input file:     in.modxna
+Residue name:   2RG
+5' capped:      0
+3' capped:      0
+HEAD atom:      P (atom #: 16)
+TAIL atom:      O3' (atom #: 38)
+----------------------------
+Input content:
+  RPO 2RP RGG
+
+============================
